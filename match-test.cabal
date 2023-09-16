@@ -1,0 +1,17 @@
+cabal-version:      2.4
+name:               match-test
+version:            0.1.0.0
+
+-- The package author(s).
+-- author: Manuela Valencia - Thomas Martinod
+
+executable match-test
+    main-is:          RegexMatchTest.hs
+
+    build-depends:    base ^>=4.18.0.0, HUnit, regex-posix, regex-tdfa
+    hs-source-dirs:   src
+    ghc-options:
+        -Wall
+        -Werror
+        -Wmissing-local-signatures
+    default-language: Haskell2010
